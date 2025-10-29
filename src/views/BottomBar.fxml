@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controllers.BottomBarController"
+      alignment="CENTER" spacing="10" styleClass="bordered-bottom" stylesheets="@application.css">
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+    <Label text="Bottom" styleClass="muted"/>
+    <Label text="•"/>
+    <Label fx:id="dateLabel"/>
+</HBox>

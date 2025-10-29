@@ -1,0 +1,6 @@
+.bordered-top, .bordered-bottom, .bordered-side {
+    -fx-border-color: #d33;
+    -fx-border-width: 2;
+}
+.title { -fx-font-size: 20px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: #666; }

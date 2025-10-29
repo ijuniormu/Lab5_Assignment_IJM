@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            prefWidth="900" prefHeight="640">
+
+    <top>
+        <!-- Top/Bottom/Center are separate templates -->
+        <fx:include source="TopBar.fxml"/>
+    </top>
+
+    <left>
+        <VBox styleClass="bordered-side" prefWidth="80" alignment="CENTER">
+            <Label text="Left"/>
+        </VBox>
+    </left>
+
+    <right>
+        <VBox styleClass="bordered-side" prefWidth="80" alignment="CENTER">
+            <Label text="Right"/>
+        </VBox>
+    </right>
+
+    <center>
+        <fx:include source="EmploymentForm.fxml"/>
+    </center>
+
+    <bottom>
+        <fx:include source="BottomBar.fxml"/>
+    </bottom>
+
+</BorderPane>

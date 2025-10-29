@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.control.*?>
+
+<HBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      spacing="12" alignment="CENTER_LEFT"
+      styleClass="bordered-top" stylesheets="@application.css">
+    <!-- Use CSS for padding to avoid Insets boilerplate -->
+    <Label text="Top" styleClass="muted"/>
+    <ImageView fitHeight="40" preserveRatio="true">
+        <!-- Internet image example -->
+        <Image url="https://upload.wikimedia.org/wikipedia/commons/8/8b/Soccer_ball.svg"/>
+    </ImageView>
+    <Label text="My favorite sport/book"/>
+</HBox>
+
