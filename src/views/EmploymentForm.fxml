@@ -76,10 +76,15 @@
                   GridPane.rowIndex="8" GridPane.columnIndex="1" GridPane.columnSpan="3"/>
     </GridPane>
 
-    <HBox alignment="CENTER">
-        <padding>
-            <Insets top="10" right="10" bottom="10" left="10"/>
-        </padding>
-        <Button text="Send Application" onAction="#onSend"/>
+    <!-- action buttons -->
+    <HBox alignment="CENTER" spacing="12">
+        <padding><Insets top="10" right="10" bottom="10" left="10"/></padding>
+        <Button text="Submit" onAction="#onSubmit"/>
+        <Button text="Read" onAction="#onRead"/>
     </HBox>
+
+    <!-- dump SELECT results here -->
+    <Label text="Database Output"/>
+    <TextArea fx:id="outputArea" prefRowCount="8" wrapText="true"/>
+
 </VBox>

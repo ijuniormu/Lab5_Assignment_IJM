@@ -2,9 +2,13 @@
   <library name="lib">
     <CLASSES>
       <root url="file://$PROJECT_DIR$/../../../../javafx-sdk-25.0.1/lib" />
+      <root url="jar://$PROJECT_DIR$/../../../../mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
+    <excluded>
+      <root url="jar://$PROJECT_DIR$/../../../../mysql-connector-j-9.4.0/mysql-connector-j-9.4.0.jar!/" />
+    </excluded>
     <jarDirectory url="file://$PROJECT_DIR$/../../../../javafx-sdk-25.0.1/lib" recursive="false" />
   </library>
 </component>
